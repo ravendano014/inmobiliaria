@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bienes Raíces SV — Propiedades</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-wrap">
+    <a href="index.html" class="brand">Bienes Raíces SV</a>
+    <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+    <div class="topbar"><div class="container topbar-wrap"><div class="topbar-left">Llámanos: <a href="tel:+50368295138">(+503) 6829‑5138</a> · <a href="tel:+50376831670">(+503) 7683‑1670</a></div><div class="topbar-right">Correo: <a href="mailto:info@bienesraicesenelsalvador.com">info@bienesraicesenelsalvador.com</a></div></div></div>
+<nav id="main-nav" class="main-nav">
+      <a href="index.html">Inicio</a>
+      <div class="nav-group"><a href="propiedades.html">Propiedades en venta</a><div class="dropdown"><a href="propiedades.html?type=Casa">Casas</a><a href="propiedades.html?type=Apartamento">Apartamentos</a><a href="propiedades.html?type=Terreno">Terrenos</a><a href="propiedades.html?type=Comercial">Locales</a></div></div>
+      <a href="propiedades.html?alquiler=1">Propiedades en alquiler</a><a href="servicios.html">Servicios para propietarios</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+<main class="site-main">
+<section class="container section">
+  <h1>Propiedades</h1>
+  <form class="filters" onsubmit="return false;">
+    <select id="f-type">
+      <option value="">Todos los tipos</option>
+      <option>Casa</option>
+      <option>Apartamento</option>
+      <option>Terreno</option>
+      <option>Comercial</option>
+    </select>
+    <input id="f-location" placeholder="Ubicación">
+    <input id="f-min" type="number" min="0" placeholder="Precio mín.">
+    <input id="f-max" type="number" min="0" placeholder="Precio máx.">
+    <select id="f-rooms">
+      <option value="">Dormitorios</option>
+      <option value="1">1+</option>
+      <option value="2">2+</option>
+      <option value="3">3+</option>
+      <option value="4">4+</option>
+    </select>
+    <button onclick="applyFilters()">Aplicar</button>
+    <button class="ghost" onclick="resetFilters()">Limpiar</button>
+  </form>
+  <div id="list" class="cards"></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <h4>Bienes Raíces SV</h4>
+      <p>Gestión de compra y venta de inmuebles en El Salvador.</p>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>Whatsapp: +503 7000-0000</li>
+        <li>Correo: info@inmobiliariasv.com</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Términos</a></li>
+        <li><a href="#">Privacidad</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container small muted">© 2025 Bienes Raíces SV. Todos los derechos reservados.</div>
+</footer>
+</body>
+</html>
